@@ -102,6 +102,6 @@ No (`main`), o bloco `#pragma omp parallel` envolve o loop de medição para alo
 - **400 dígitos:** Pico de `1.72x`
 - **512 dígitos:** Pico de `1.89x`
 
-- **Efeito do (*Oversubscription*):**Quando testamos com 8 threads em um processador de 6 núcleos tivemos piora no desempenho. Isso acabou nos fazendo chegar a conclusão que o número limite de threads ativas, pelo menos nesse caso, deve ser igual ou menor ao total de núcleos físicos do sistema.
+- **Efeito observado:** Quando testamos com 8 threads em um processador de 6 núcleos tivemos piora no desempenho. Isso acabou nos fazendo chegar a conclusão que o número limite de threads ativas, pelo menos nesse caso, deve ser igual ou menor ao total de núcleos físicos do sistema.
 
 - **Capacidade Máxima:** Foi definida por `#define MAX_DIGITS 1024`. Nossa implementação atual suporta números com no máximo 512 dígitos no algoritmo de Karatsuba. Vale ressaltar que esse limite vem do codigo original, apenas paralelizamos ele, sem modificações em sua lógica.
